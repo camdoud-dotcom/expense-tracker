@@ -1,0 +1,11 @@
+C:\Users\2004554\OneDrive - Dundee and Angus College\jimmys classes\c#\expense tracker\ExpsenseTracker\ExpsenseTracker\bin\Debug\ExpsenseTracker.exe.config
+C:\Users\2004554\OneDrive - Dundee and Angus College\jimmys classes\c#\expense tracker\ExpsenseTracker\ExpsenseTracker\bin\Debug\ExpsenseTracker.exe
+C:\Users\2004554\OneDrive - Dundee and Angus College\jimmys classes\c#\expense tracker\ExpsenseTracker\ExpsenseTracker\bin\Debug\ExpsenseTracker.pdb
+C:\Users\2004554\OneDrive - Dundee and Angus College\jimmys classes\c#\expense tracker\ExpsenseTracker\ExpsenseTracker\obj\Debug\ExpsenseTracker.csproj.AssemblyReference.cache
+C:\Users\2004554\OneDrive - Dundee and Angus College\jimmys classes\c#\expense tracker\ExpsenseTracker\ExpsenseTracker\obj\Debug\ExpsenseTracker.Form1.resources
+C:\Users\2004554\OneDrive - Dundee and Angus College\jimmys classes\c#\expense tracker\ExpsenseTracker\ExpsenseTracker\obj\Debug\ExpsenseTracker.Properties.Resources.resources
+C:\Users\2004554\OneDrive - Dundee and Angus College\jimmys classes\c#\expense tracker\ExpsenseTracker\ExpsenseTracker\obj\Debug\ExpsenseTracker.csproj.GenerateResource.cache
+C:\Users\2004554\OneDrive - Dundee and Angus College\jimmys classes\c#\expense tracker\ExpsenseTracker\ExpsenseTracker\obj\Debug\ExpsenseTracker.csproj.CoreCompileInputs.cache
+C:\Users\2004554\OneDrive - Dundee and Angus College\jimmys classes\c#\expense tracker\ExpsenseTracker\ExpsenseTracker\obj\Debug\ExpsenseTracker.exe
+C:\Users\2004554\OneDrive - Dundee and Angus College\jimmys classes\c#\expense tracker\ExpsenseTracker\ExpsenseTracker\obj\Debug\ExpsenseTracker.pdb
+C:\Users\2004554\OneDrive - Dundee and Angus College\jimmys classes\c#\expense tracker\ExpsenseTracker\ExpsenseTracker\obj\Debug\ExpsenseTracker.exe.config
